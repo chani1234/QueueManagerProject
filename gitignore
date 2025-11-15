@@ -1,15 +1,18 @@
-# Build Folders
+# Build results
 bin/
 obj/
 
 # User-specific files
 *.user
 *.suo
-*.userprefs
+*.userosscache
+*.sln.docstates
 
-# Visual Studio
-.vs/
-*.vscode/
+# Rider IDE
+.idea/
+
+# VS Code
+.vscode/
 
 # NuGet
 *.nupkg
